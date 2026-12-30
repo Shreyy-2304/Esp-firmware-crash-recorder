@@ -22,6 +22,6 @@ Built with ESP-IDF v6.1.1, FreeRTOS and C. Simulated in Wokwi.
 - Tested in simulation only
 - Uses a public MQTT broker, so no private data is sent
 
-##Images
-![Circuit](images\Screenshot 2026-12-30 180730.png)
-![Reports](images\Screenshot 2026-12-30 191133.png)
+## Images
+- ![Circuit](images\circuit_img/png)
+- ![Reports](images\record_img.png)
